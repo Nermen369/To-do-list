@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Responsive Form</title>
+</head>
+<body>
+    <div class="container">
+        <form class="form-input" id="contactForm">
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" class="text" placeholder="First name" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" class="text" placeholder="Second name" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-at"></i>
+                <input type="text" class="text" placeholder="Username" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-phone"></i>
+                <input type="text" class="text" placeholder="Phone" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" class="text" placeholder="Email" required>
+            </div>
+            <button type="submit" class="sub-btn">Send</button>
+        </form>
+        <div id="successMessage" class="success" style="display: none;">Form submitted successfully!</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
